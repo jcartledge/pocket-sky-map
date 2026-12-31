@@ -21,6 +21,8 @@ Everything is in `index.html`: no build step, and no dependencies apart from a G
 
 Then open http://localhost:8000. Phones need HTTPS for location, motion and the camera, so test those on the hosted page.
 
+Every push to `main` deploys the site with `.github/workflows/deploy.yml`. In the repo's Pages settings, the source must be set to **GitHub Actions**.
+
 ## How it works
 
 - Stars to magnitude 5.5, moved from J2000 to the current equinox.
